@@ -1,0 +1,228 @@
+.root {
+  -fx-font-family: "Arial";
+  -fx-font-size: 14px;
+  -fx-text-fill: #281820;
+  -fx-background-color: #fff3d4;
+}
+
+.app-shell, .page-scroll, .page-scroll > .viewport, .page {
+  -fx-background-color: #fff3d4;
+}
+
+.page {
+  -fx-max-width: 1120px;
+}
+
+.top-nav {
+  -fx-background-color: #59152a;
+  -fx-border-color: #281820;
+  -fx-border-width: 0 0 3 0;
+}
+
+.brand, .landing-brand {
+  -fx-font-size: 28px;
+  -fx-font-weight: 900;
+}
+
+.brand { -fx-text-fill: #fff3d4; }
+.landing-brand { -fx-text-fill: #59152a; }
+
+.nav-button {
+  -fx-background-color: transparent;
+  -fx-text-fill: #fff3d4;
+  -fx-font-weight: 800;
+  -fx-padding: 9 12;
+  -fx-cursor: hand;
+}
+
+.nav-button:hover, .nav-button.active {
+  -fx-background-color: #fff3d4;
+  -fx-text-fill: #59152a;
+}
+
+.landing, .auth-background {
+  -fx-background-color: #fff3d4;
+}
+
+.hero-title {
+  -fx-font-size: 72px;
+  -fx-font-weight: 900;
+  -fx-text-fill: #59152a;
+  -fx-line-spacing: -10;
+}
+
+.hero {
+  -fx-background-color: #f2bd43;
+  -fx-border-color: #281820;
+  -fx-border-width: 3;
+  -fx-padding: 38;
+  -fx-effect: dropshadow(three-pass-box, #59152a, 0, 0, 9, 9);
+}
+
+.hero-heading { -fx-font-size: 43px; }
+
+.notice-board {
+  -fx-pref-width: 420px;
+  -fx-min-height: 470px;
+  -fx-padding: 35;
+  -fx-background-color: #d59a62;
+  -fx-border-color: #281820;
+  -fx-border-width: 3;
+  -fx-effect: dropshadow(three-pass-box, #59152a, 0, 0, 10, 10);
+}
+
+.board-note, .paper-card, .auth-card, .item-card, .filter-bar {
+  -fx-background-color: #fffaf0;
+  -fx-border-color: #281820;
+  -fx-border-width: 3;
+  -fx-padding: 22;
+  -fx-effect: dropshadow(three-pass-box, #281820, 0, 0, 6, 6);
+}
+
+.board-note { -fx-min-width: 300px; }
+.auth-card { -fx-effect: dropshadow(three-pass-box, #59152a, 0, 0, 9, 9); }
+
+.page-title, .section-title, .card-title {
+  -fx-font-weight: 900;
+  -fx-text-fill: #281820;
+}
+
+.page-title { -fx-font-size: 38px; }
+.section-title { -fx-font-size: 24px; }
+.card-title { -fx-font-size: 18px; }
+.body-copy { -fx-font-size: 16px; -fx-text-fill: #735d65; }
+.muted { -fx-text-fill: #735d65; }
+.eyebrow { -fx-font-size: 11px; -fx-font-weight: 900; -fx-text-fill: #59152a; }
+.error { -fx-text-fill: #9d1732; -fx-font-weight: 800; }
+
+.text-field, .password-field, .text-area, .combo-box, .date-picker {
+  -fx-background-color: #fffdf6;
+  -fx-border-color: #281820;
+  -fx-border-width: 2;
+  -fx-background-radius: 0;
+  -fx-border-radius: 0;
+  -fx-padding: 9;
+  -fx-min-height: 42px;
+}
+
+.action-button {
+  -fx-border-color: #281820;
+  -fx-border-width: 3;
+  -fx-background-radius: 0;
+  -fx-border-radius: 0;
+  -fx-padding: 11 16;
+  -fx-font-weight: 900;
+  -fx-cursor: hand;
+  -fx-effect: dropshadow(three-pass-box, #281820, 0, 0, 4, 4);
+}
+
+.action-button.primary { -fx-background-color: #f25f4b; -fx-text-fill: white; }
+.action-button.maroon { -fx-background-color: #59152a; -fx-text-fill: white; }
+.action-button.gold { -fx-background-color: #f2bd43; }
+.action-button.secondary { -fx-background-color: #fffaf0; }
+.action-button.danger { -fx-background-color: #b72f43; -fx-text-fill: white; }
+.action-button.link {
+  -fx-background-color: transparent;
+  -fx-border-width: 0;
+  -fx-effect: none;
+  -fx-text-fill: #59152a;
+  -fx-underline: true;
+}
+
+.item-card { -fx-pref-width: 275px; }
+.photo-holder, .item-icon {
+  -fx-background-color: #f0dfbb;
+  -fx-border-color: #281820;
+  -fx-border-width: 2;
+}
+.item-icon { -fx-font-size: 28px; -fx-font-weight: 900; }
+
+.tag {
+  -fx-padding: 4 8;
+  -fx-border-color: #281820;
+  -fx-border-width: 2;
+  -fx-font-size: 10px;
+  -fx-font-weight: 900;
+}
+.tag.lost { -fx-background-color: #f25f4b; -fx-text-fill: white; }
+.tag.found { -fx-background-color: #f2bd43; }
+
+.stats { -fx-background-color: #59152a; -fx-padding: 1; }
+.stat {
+  -fx-alignment: center;
+  -fx-padding: 22;
+  -fx-pref-width: 240px;
+  -fx-background-color: #59152a;
+}
+.stat .label { -fx-text-fill: white; }
+.stat-number { -fx-font-size: 31px; -fx-font-weight: 900; }
+.empty { -fx-padding: 45; -fx-border-color: #281820; -fx-border-style: dashed; }
+.claim-box { -fx-padding: 14; -fx-background-color: #f6df9f; -fx-border-color: #281820; }
+.profile-avatar {
+  -fx-font-size: 44px;
+  -fx-font-weight: 900;
+  -fx-alignment: center;
+  -fx-pref-width: 110px;
+  -fx-pref-height: 110px;
+  -fx-background-color: #f2bd43;
+  -fx-border-color: #281820;
+  -fx-border-width: 3;
+}
+
+.message {
+  -fx-padding: 10 14;
+  -fx-background-color: white;
+  -fx-border-color: #281820;
+  -fx-border-width: 2;
+  -fx-max-width: 470px;
+}
+.message.mine { -fx-background-color: #f2bd43; }
+
+.scroll-pane { -fx-background-color: transparent; }
+
+/* ---- v2 additions: notifications, matches, verification, undo and recent stacks ---- */
+.action-button.gold-badge {
+  -fx-background-color: #f2bd43;
+  -fx-text-fill: #281820;
+  -fx-background-radius: 99;
+  -fx-border-radius: 99;
+  -fx-padding: 3 12;
+  -fx-font-size: 12px;
+}
+.badge-gold-count {
+  -fx-background-color: #f2bd43;
+  -fx-text-fill: #281820;
+  -fx-font-size: 11px;
+  -fx-font-weight: 900;
+  -fx-padding: 1 6;
+  -fx-background-radius: 99;
+  -fx-border-color: #281820;
+  -fx-border-radius: 99;
+}
+.recent-box {
+  -fx-background-color: #fffaf0;
+  -fx-border-color: #281820;
+  -fx-border-width: 3;
+  -fx-padding: 16;
+  -fx-effect: dropshadow(three-pass-box, #f25f4b, 0, 0, 6, 6);
+}
+.secret-box {
+  -fx-background-color: #fff6dc;
+  -fx-border-color: #59152a;
+  -fx-border-style: dashed;
+  -fx-border-width: 2;
+  -fx-padding: 14;
+}
+.dsa-readout {
+  -fx-background-color: #2a1820;
+  -fx-text-fill: #f6e4d6;
+  -fx-padding: 10 14;
+  -fx-font-size: 13px;
+  -fx-border-color: #f2bd43;
+  -fx-border-width: 0 0 0 6;
+}
+.dsa-readout:empty { -fx-padding: 0; }
+.chip-good { -fx-background-color: #d8f2d0; -fx-padding: 3 10; -fx-border-color: #281820; -fx-border-width: 2; }
+.chip-bad { -fx-background-color: #fbd5cf; -fx-padding: 3 10; -fx-border-color: #281820; -fx-border-width: 2; }
+.verify-front { -fx-effect: dropshadow(three-pass-box, #f2bd43, 0, 0, 8, 8); }
+.verify-wait { -fx-opacity: .8; }
